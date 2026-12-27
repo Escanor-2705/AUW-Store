@@ -24,6 +24,7 @@
         <li><a href="AUWFAQ.html">FAQ</a></li>
         <li><a href="AUW_contact.html">Contact</a></li>
     </ul>
+    <button type="button" class="nav-panier" id="ouvrir-panier">Panier (<span id="badge-panier">0</span>)</button>
     <a href="https://wa.me/242067079825" class="nav-wa js-wa" data-msg="Salut AUW ! J'ai une question.">WhatsApp</a>
 </nav>
 <section class="hero">
@@ -63,7 +64,8 @@
             <p class="prix">10 500 FCFA</p>
             <label for="taille-blanc" class="note">Taille</label>
             <select id="taille-blanc"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
-            <button class="btn-wa js-commander" data-produit="T-shirt Blanc" data-prix="10 500 FCFA" data-taille="taille-blanc">Commander sur WhatsApp</button>
+            <button type="button" class="btn-wa js-ajouter" data-produit="T-shirt Blanc" data-valeur="10500" data-acompte="7500" data-taille="taille-blanc">Ajouter au panier</button>
+            <button type="button" class="btn-ligne js-commander" data-produit="T-shirt Blanc" data-valeur="10500" data-acompte="7500" data-taille="taille-blanc">Commander sur WhatsApp</button>
         </div>
         <div class="carte">
             <img src="tshirt-noir.jpg" alt="T-shirt Noir AUW">
@@ -71,7 +73,8 @@
             <p class="prix">10 500 FCFA</p>
             <label for="taille-noir" class="note">Taille</label>
             <select id="taille-noir"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
-            <button class="btn-wa js-commander" data-produit="T-shirt Noir" data-prix="10 500 FCFA" data-taille="taille-noir">Commander sur WhatsApp</button>
+            <button type="button" class="btn-wa js-ajouter" data-produit="T-shirt Noir" data-valeur="10500" data-acompte="7500" data-taille="taille-noir">Ajouter au panier</button>
+            <button type="button" class="btn-ligne js-commander" data-produit="T-shirt Noir" data-valeur="10500" data-acompte="7500" data-taille="taille-noir">Commander sur WhatsApp</button>
         </div>
         <div class="carte">
             <img id="img-crop" src="crop-top-noir.jpg" alt="Crop top femme AUW">
@@ -80,7 +83,8 @@
             <label for="couleur-crop" class="note">Couleur</label>
             <select id="couleur-crop"><option value="noir">Noir</option><option value="blanc">Blanc</option><option value="rose">Rose</option></select>
             <p class="note">Taille unique, tissu stretch</p>
-            <button class="btn-wa js-commander" data-produit="Crop Top Femme (taille unique)" data-prix="7 000 FCFA" data-taille="couleur-crop" data-label="Couleur">Commander sur WhatsApp</button>
+            <button type="button" class="btn-wa js-ajouter" data-produit="Crop Top Femme (taille unique)" data-valeur="7000" data-acompte="5000" data-taille="couleur-crop" data-label="Couleur">Ajouter au panier</button>
+            <button type="button" class="btn-ligne js-commander" data-produit="Crop Top Femme (taille unique)" data-valeur="7000" data-acompte="5000" data-taille="couleur-crop" data-label="Couleur">Commander sur WhatsApp</button>
         </div>
     </div>
     <p class="note" style="margin-top:15px">Livraison à Brazzaville en plus : 1 000 FCFA (quartiers proches), 1 500 à 2 000 FCFA (quartiers éloignés).</p>
@@ -132,7 +136,7 @@
     <div>
         <h4>CERCLE FONDATEUR</h4>
         <p>Recevez nos nouveautés en avant-première.</p>
-        <a href="#" class="js-wa" data-msg="Salut AUW ! Je veux rejoindre le cercle fondateur.">Rejoindre sur WhatsApp</a>
+        <a href="https://wa.me/242067079825" class="js-wa" data-msg="Salut AUW ! Je veux rejoindre le cercle fondateur.">Rejoindre sur WhatsApp</a>
     </div>
 </footer>
 <script src="AUWstore.js"></script>

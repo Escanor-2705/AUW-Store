@@ -75,3 +75,21 @@ a{color:inherit}
 .footer p{color:#bbb;font-size:14px}
 .footer a{color:#ccc;text-decoration:none;font-size:14px;display:block;margin-bottom:8px}
 .footer a:hover{color:gold}
+
+/* panier */
+.btn-ligne{width:100%;margin-top:8px;padding:10px;border-radius:20px;border:2px solid #111;background:transparent;color:#111;font:bold 14px Arial,sans-serif;cursor:pointer}
+.nav-panier{margin-left:auto;background:#fff;color:#111;border:2px solid #111;border-radius:20px;padding:6px 14px;font:bold 14px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+@media(min-width:701px){.menu{margin-left:auto}.nav-panier{margin-left:0}}
+@media(max-width:420px){.navbar{gap:8px}.logo img{height:34px}.nav-wa,.nav-panier{padding:6px 10px;font-size:13px}}
+#panier{width:min(440px,92vw);border:0;border-radius:12px;padding:20px;color:#111}
+#panier::backdrop{background:rgba(0,0,0,.6)}
+#panier label{display:block;font-weight:bold;margin-top:12px}
+#panier select,#panier input{width:100%;padding:10px;border-radius:8px;border:1px solid #bbb;font-size:16px}
+.ligne{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.ligne span{flex:1}
+.ligne button{width:34px;height:34px;border-radius:50%;border:1px solid #111;background:#fff;font-size:18px;cursor:pointer}
+#totaux{font-weight:bold;margin-top:12px}
+#envoyer:disabled{opacity:.4;cursor:default}
+#confirmation-ajout{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 20px;border-radius:8px;margin:0;z-index:99;visibility:hidden}
+#confirmation-ajout.visible{visibility:visible}
+.bandeau{background:#111;color:gold;font-weight:bold;padding:12px;border-radius:8px}
