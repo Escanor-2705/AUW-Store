@@ -9,7 +9,7 @@ function toggleMenu() {
 }
 
 // PROMO DES FÊTES : mettre active à true pour l'afficher et l'appliquer
-const PROMO = { active: false, remise: 0.20, debut: "2026-12-27", fin: "2027-01-07" };
+const PROMO = { active: true, remise: 0.20, debut: "2026-12-27", fin: "2027-01-09" };
 
 function promoEnCours() {
     const d = new Date();
