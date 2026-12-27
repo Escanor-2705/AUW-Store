@@ -8,15 +8,16 @@ function toggleMenu() {
     document.querySelector(".menu").classList.toggle("actif");
 }
 
-// PROMO DES FÊTES : mettre active à true pour l'afficher et l'appliquer
-const PROMO = { active: true, remise: 0.20, debut: "2026-12-27", fin: "2027-01-09" };
+// PROMO DES FÊTES : pour changer la durée, modifier la date "fin" (année-mois-jour, ce jour inclus)
+const PROMO = { active: true, debut: "2026-12-27", fin: "2027-01-09",
+    prix: { 10500: 8500, 7000: 5500 } }; // prix normal : prix promo
 
 function promoEnCours() {
     const d = new Date();
     const jour = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
     return PROMO.active && jour >= PROMO.debut && jour <= PROMO.fin;
 }
-function prixActuel(prix) { return promoEnCours() ? Math.round(prix * (1 - PROMO.remise)) : prix; }
+function prixActuel(prix) { return promoEnCours() ? (PROMO.prix[prix] || prix) : prix; }
 function fcfa(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0FCFA"; }
 
 function article(bouton) {
@@ -139,7 +140,9 @@ if (promoEnCours()) {
         prix.appendChild(ancien);
     });
     const boutique = document.querySelector("#boutique h2");
-    if (boutique) boutique.insertAdjacentHTML("afterend", '<p class="bandeau">Promo des fêtes : -20 % jusqu\'au 7 janvier. L\'acompte ne change pas, la remise est déduite du solde.</p>');
+    if (boutique) boutique.insertAdjacentHTML("afterend", '<p class="bandeau">Promo des fêtes jusqu\'au ' + new Date(PROMO.fin + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) +
+        ' : T-shirt ' + fcfa(prixActuel(10500)) + ', crop top ' + fcfa(prixActuel(7000)) + '. Avec NDYC Paiement Advanced, l\'acompte ne change pas et le solde passe à ' +
+        fcfa(prixActuel(10500) - 7500) + ' (T-shirt) ou ' + fcfa(prixActuel(7000) - 5000) + ' (crop top).</p>');
 }
 
 // Le menu mobile se referme après un clic
